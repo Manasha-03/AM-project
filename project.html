@@ -1,42 +1,65 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Restaurant Menu</title>
+    <title>College Event Registration System</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>ABC Restaurant</h1>
+    <div class="container">
 
-    <h2>Today's Menu</h2>
+        <h1>College Event Registration</h1>
+        <p>Fill the form to register for the event</p>
 
-    <ul>
-        <li>Chicken Biryani - ₹220</li>
-        <li>Veg Fried Rice - ₹150</li>
-        <li>Paneer Butter Masala - ₹180</li>
-        <li>Butter Naan - ₹40</li>
-        <li>Fresh Juice - ₹80</li>
-    </ul>
+        <form>
 
-    <h2>Customer Details</h2>
+            <label>Student Name</label><br>
+            <input type="text" placeholder="Enter your name"><br><br>
 
-    <form>
-        Name:<br>
-        <input type="text"><br><br>
+            <label>Register Number</label><br>
+            <input type="text" placeholder="Enter register number"><br><br>
 
-        Phone Number:<br>
-        <input type="number"><br><br>
+            <label>Email</label><br>
+            <input type="email" placeholder="Enter email"><br><br>
 
-        Select Item:<br>
-        <select>
-            <option>Chicken Biryani</option>
-            <option>Veg Fried Rice</option>
-            <option>Paneer Butter Masala</option>
-            <option>Butter Naan</option>
-        </select><br><br>
+            <label>Department</label><br>
+            <select>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>MECH</option>
+            </select><br><br>
 
-        <button>Place Order</button>
-    </form>
+            <label>Year</label><br>
+
+            <input type="radio" name="year"> I Year
+            <input type="radio" name="year"> II Year
+            <input type="radio" name="year"> III Year
+            <input type="radio" name="year"> IV Year
+
+            <br><br>
+
+            <label>Select Events</label><br>
+
+            <input type="checkbox"> Paper Presentation<br>
+            <input type="checkbox"> Coding Contest<br>
+            <input type="checkbox"> Debugging<br>
+            <input type="checkbox"> Quiz<br><br>
+
+            <label>Phone Number</label><br>
+            <input type="tel" placeholder="Enter phone number"><br><br>
+
+            <label>Comments</label><br>
+            <textarea rows="4" cols="30"></textarea><br><br>
+
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+    </div>
 
 </body>
 </html>
